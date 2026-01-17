@@ -1,0 +1,25 @@
+name: app_paywall
+description: A Flutter package to integrate a RevenueCat paywall with fallback offers.
+version: 0.0.1
+homepage: https://github.com/waqarcoding/app_paywall
+
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.5
+  purchases_flutter: ^4.3.0
+  purchases_ui_flutter: ^6.17.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
